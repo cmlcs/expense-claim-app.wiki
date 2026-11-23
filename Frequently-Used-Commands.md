@@ -5,3 +5,5 @@ sf project deploy start \
 sf code-analyzer run \
   --workspace force-app \
   --severity-threshold 3
+
+git push -u origin feature/guest-expense-claim
